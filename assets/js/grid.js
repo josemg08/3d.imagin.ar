@@ -63,7 +63,14 @@ function createGridItems(images, grid) {
         img.src = image.src;
         img.alt = image.alt;
 
-        gridItem.appendChild(img);
+        // Each tile opens the model's download page.
+        const link = document.createElement('a');
+        link.href = image.link;
+        link.target = '_blank';
+        link.rel = 'noopener';
+
+        link.appendChild(img);
+        gridItem.appendChild(link);
         grid.appendChild(gridItem);
     })
 }

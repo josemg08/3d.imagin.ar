@@ -24,8 +24,8 @@ A curated platform showcasing high-quality 3D models with quick access to their 
 
 ## Links
 
-- [Website](https://imagin.ar)
-- [Browse All Models](https://imagin.ar/#gallery)
+- [Website](https://3d.imagin.ar)
+- [Browse All Models](https://3d.imagin.ar)
 
 ## License
 
